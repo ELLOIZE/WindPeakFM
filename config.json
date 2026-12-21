@@ -1,0 +1,22 @@
+{
+  "seeds": [17,29,43],
+  "source_steps": 1920,
+  "target_steps": 1280,
+  "updates": 800,
+  "validate_every": 200,
+  "source_lr": 0.001,
+  "target_lr": 0.0006,
+  "am_lr": 0.0003,
+  "rl_lr": 0.00003,
+  "guide_lr": 0.0003,
+  "fm_batch": 32,
+  "groups": 6,
+  "draws": 4,
+  "sde_steps": 20,
+  "samples": 64,
+  "batch": 16,
+  "tau": 0.5,
+  "beta": 1.0,
+  "strength": 1.0,
+  "bootstrap": 10000
+}

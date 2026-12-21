@@ -1,0 +1,377 @@
+{
+  "fs": 500,
+  "unit": "Pa",
+  "taps": [
+    {
+      "source": "401-01",
+      "target": "15-20",
+      "source_xy": [
+        0.4912720295659061,
+        -0.30405598400457484
+      ],
+      "target_xy": [
+        0.4533333333333333,
+        -0.3111111111111111
+      ],
+      "target_xyz_cm": [
+        3.4,
+        -3.475,
+        11.25
+      ],
+      "distance": 0.03858911103299499
+    },
+    {
+      "source": "401-02",
+      "target": "15-19",
+      "source_xy": [
+        0.4219785600615674,
+        -0.3040559840045748
+      ],
+      "target_xy": [
+        0.3,
+        -0.3111111111111111
+      ],
+      "target_xyz_cm": [
+        2.25,
+        -3.475,
+        11.25
+      ],
+      "distance": 0.12218242072075179
+    },
+    {
+      "source": "WT14-04",
+      "target": "15-22",
+      "source_xy": [
+        -0.21365418568454247,
+        -0.3040559840045748
+      ],
+      "target_xy": [
+        -0.3,
+        -0.4666666666666667
+      ],
+      "target_xyz_cm": [
+        -2.25,
+        -5.225,
+        11.25
+      ],
+      "distance": 0.18411364361619434
+    },
+    {
+      "source": "WT14-05",
+      "target": "15-17",
+      "source_xy": [
+        -0.28294758115755797,
+        -0.3040559840045748
+      ],
+      "target_xy": [
+        -0.3,
+        -0.3111111111111111
+      ],
+      "target_xyz_cm": [
+        -2.25,
+        -3.475,
+        11.25
+      ],
+      "distance": 0.018454262566341015
+    }
+  ],
+  "source_doi": "10.5281/zenodo.18432393",
+  "target_doi": "10.5281/zenodo.18702612",
+  "trials": [
+    {
+      "id": "S2E1#244",
+      "split": "source",
+      "angle": null,
+      "file": "S2E1_244.npz"
+    },
+    {
+      "id": "S2E1#245",
+      "split": "source",
+      "angle": null,
+      "file": "S2E1_245.npz"
+    },
+    {
+      "id": "S2E1#246",
+      "split": "source",
+      "angle": null,
+      "file": "S2E1_246.npz"
+    },
+    {
+      "id": "S2E1#248",
+      "split": "source",
+      "angle": null,
+      "file": "S2E1_248.npz"
+    },
+    {
+      "id": "S2E1#249",
+      "split": "source",
+      "angle": null,
+      "file": "S2E1_249.npz"
+    },
+    {
+      "id": "S2E1#251",
+      "split": "source",
+      "angle": null,
+      "file": "S2E1_251.npz"
+    },
+    {
+      "id": "S2E1#253",
+      "split": "source",
+      "angle": null,
+      "file": "S2E1_253.npz"
+    },
+    {
+      "id": "S2E1#254",
+      "split": "source",
+      "angle": null,
+      "file": "S2E1_254.npz"
+    },
+    {
+      "id": "S2E1#256",
+      "split": "source",
+      "angle": null,
+      "file": "S2E1_256.npz"
+    },
+    {
+      "id": "S2E1#258",
+      "split": "source",
+      "angle": null,
+      "file": "S2E1_258.npz"
+    },
+    {
+      "id": "S2E1#259",
+      "split": "source",
+      "angle": null,
+      "file": "S2E1_259.npz"
+    },
+    {
+      "id": "S2E1#260",
+      "split": "source",
+      "angle": null,
+      "file": "S2E1_260.npz"
+    },
+    {
+      "id": "S2E1#262",
+      "split": "source",
+      "angle": null,
+      "file": "S2E1_262.npz"
+    },
+    {
+      "id": "S2E1#263",
+      "split": "source",
+      "angle": null,
+      "file": "S2E1_263.npz"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A000-C02-R01",
+      "split": "train",
+      "angle": 0,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A000-C02-R01_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A000-C02-R02",
+      "split": "train",
+      "angle": 0,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A000-C02-R02_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A000-C02-R03",
+      "split": "train",
+      "angle": 0,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A000-C02-R03_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A000-C02-R04",
+      "split": "train",
+      "angle": 0,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A000-C02-R04_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A000-C02-R05",
+      "split": "train",
+      "angle": 0,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A000-C02-R05_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A000-C02-R06",
+      "split": "train",
+      "angle": 0,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A000-C02-R06_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A000-C02-R07",
+      "split": "train",
+      "angle": 0,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A000-C02-R07_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A030-C02-R01",
+      "split": "train",
+      "angle": 30,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A030-C02-R01_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A030-C02-R02",
+      "split": "train",
+      "angle": 30,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A030-C02-R02_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A030-C02-R03",
+      "split": "train",
+      "angle": 30,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A030-C02-R03_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A030-C02-R04",
+      "split": "train",
+      "angle": 30,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A030-C02-R04_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A030-C02-R05",
+      "split": "train",
+      "angle": 30,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A030-C02-R05_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A030-C02-R06",
+      "split": "train",
+      "angle": 30,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A030-C02-R06_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A030-C02-R07",
+      "split": "train",
+      "angle": 30,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A030-C02-R07_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A045-C02-R01",
+      "split": "train",
+      "angle": 45,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A045-C02-R01_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A045-C02-R02",
+      "split": "train",
+      "angle": 45,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A045-C02-R02_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A045-C02-R03",
+      "split": "train",
+      "angle": 45,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A045-C02-R03_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A045-C02-R04",
+      "split": "train",
+      "angle": 45,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A045-C02-R04_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A045-C02-R05",
+      "split": "train",
+      "angle": 45,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A045-C02-R05_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A045-C02-R06",
+      "split": "train",
+      "angle": 45,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A045-C02-R06_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A000-C02-R08",
+      "split": "validation",
+      "angle": 0,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A000-C02-R08_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A030-C02-R08",
+      "split": "validation",
+      "angle": 30,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A030-C02-R08_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A045-C02-R08",
+      "split": "validation",
+      "angle": 45,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A045-C02-R08_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A060-C02-R01",
+      "split": "test",
+      "angle": 60,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A060-C02-R01_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A060-C02-R02",
+      "split": "test",
+      "angle": 60,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A060-C02-R02_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A060-C02-R03",
+      "split": "test",
+      "angle": 60,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A060-C02-R03_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A060-C02-R04",
+      "split": "test",
+      "angle": 60,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A060-C02-R04_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A060-C02-R05",
+      "split": "test",
+      "angle": 60,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A060-C02-R05_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A060-C02-R06",
+      "split": "test",
+      "angle": 60,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A060-C02-R06_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A090-C02-R01",
+      "split": "test",
+      "angle": 90,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A090-C02-R01_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A090-C02-R02",
+      "split": "test",
+      "angle": 90,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A090-C02-R02_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A090-C02-R03",
+      "split": "test",
+      "angle": 90,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A090-C02-R03_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A090-C02-R04",
+      "split": "test",
+      "angle": 90,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A090-C02-R04_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A090-C02-R05",
+      "split": "test",
+      "angle": 90,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A090-C02-R05_01.mat"
+    },
+    {
+      "id": "TFCA-M3-CC-5029-A090-C02-R06",
+      "split": "test",
+      "angle": 90,
+      "file": "TFCA - Volume 2 - Wind Field and Aerodynamic Data for Low-Rise Building in Downburst-like Experimental Flows/S4. 1-400 LRB (M3)/E3. DB + ABL Wind/D2. Measurement Data/TFCA-M3-CC-5029-A090-C02-R06_01.mat"
+    }
+  ],
+  "sha256": "415f3f79b3f9c7b55ee66044d53c4f9e60089e77a63c17b6c1b64de63b6568b3"
+}
