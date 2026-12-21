@@ -75,92 +75,92 @@
       "distance": 0.018454262566341015
     }
   ],
-  "source_doi": "10.5281/zenodo.18432393",
+  "source_doi": "10.5281/zenodo.17882780",
   "target_doi": "10.5281/zenodo.18702612",
   "trials": [
     {
       "id": "S2E1#244",
       "split": "source",
       "angle": null,
-      "file": "S2E1_244.npz"
+      "file": "S2E1#244_01.mat"
     },
     {
       "id": "S2E1#245",
       "split": "source",
       "angle": null,
-      "file": "S2E1_245.npz"
+      "file": "S2E1#245_01.mat"
     },
     {
       "id": "S2E1#246",
       "split": "source",
       "angle": null,
-      "file": "S2E1_246.npz"
+      "file": "S2E1#246_01.mat"
     },
     {
       "id": "S2E1#248",
       "split": "source",
       "angle": null,
-      "file": "S2E1_248.npz"
+      "file": "S2E1#248_01.mat"
     },
     {
       "id": "S2E1#249",
       "split": "source",
       "angle": null,
-      "file": "S2E1_249.npz"
+      "file": "S2E1#249_01.mat"
     },
     {
       "id": "S2E1#251",
       "split": "source",
       "angle": null,
-      "file": "S2E1_251.npz"
+      "file": "S2E1#251_01.mat"
     },
     {
       "id": "S2E1#253",
       "split": "source",
       "angle": null,
-      "file": "S2E1_253.npz"
+      "file": "S2E1#253_01.mat"
     },
     {
       "id": "S2E1#254",
       "split": "source",
       "angle": null,
-      "file": "S2E1_254.npz"
+      "file": "S2E1#254_01.mat"
     },
     {
       "id": "S2E1#256",
       "split": "source",
       "angle": null,
-      "file": "S2E1_256.npz"
+      "file": "S2E1#256_01.mat"
     },
     {
       "id": "S2E1#258",
       "split": "source",
       "angle": null,
-      "file": "S2E1_258.npz"
+      "file": "S2E1#258_01.mat"
     },
     {
       "id": "S2E1#259",
       "split": "source",
       "angle": null,
-      "file": "S2E1_259.npz"
+      "file": "S2E1#259_01.mat"
     },
     {
       "id": "S2E1#260",
       "split": "source",
       "angle": null,
-      "file": "S2E1_260.npz"
+      "file": "S2E1#260_01.mat"
     },
     {
       "id": "S2E1#262",
       "split": "source",
       "angle": null,
-      "file": "S2E1_262.npz"
+      "file": "S2E1#262_01.mat"
     },
     {
       "id": "S2E1#263",
       "split": "source",
       "angle": null,
-      "file": "S2E1_263.npz"
+      "file": "S2E1#263_01.mat"
     },
     {
       "id": "TFCA-M3-CC-5029-A000-C02-R01",

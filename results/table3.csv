@@ -1,0 +1,5 @@
+Training condition,Magnitude CRPS (Pa),Delta (Pa),Timing CRPS (ms),Delta (ms),ES (Pa)
+"AM, both terms",8.8259,-0.498,351.14,-1.10,8.9683
+"AM, magnitude only",8.8222,-0.502,351.45,-0.78,8.9678
+"AM, timing only",9.3326,+0.008,352.20,-0.03,9.0114
+Additional FM,9.2676,-0.057,352.25,+0.02,9.0078

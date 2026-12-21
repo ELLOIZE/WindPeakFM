@@ -1,0 +1,18 @@
+{
+  "rows": 45765,
+  "draws": 2928960,
+  "original_rows": 25425,
+  "original_contrasts": 30,
+  "max_abs_error": {
+    "peak_crps": 1.2150832588986304e-05,
+    "time_crps": 2.0093506281071427e-07,
+    "tail_crps": 5.154382613170583e-06,
+    "brier": 0.0,
+    "p_exceed": 0.0,
+    "observed": 0.0,
+    "median_bias": 7.62939453125e-06,
+    "below_lo": 0.0,
+    "above_hi": 0.0,
+    "peak_coverage": 0.0
+  }
+}

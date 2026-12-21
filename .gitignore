@@ -19,3 +19,10 @@ data/*
 *.ckpt
 *.safetensors
 *.pem
+
+# Only summary statistics and the two paper previews are tracked.
+!results/*.csv
+!data/geometry.json
+!data/arrays.json
+!data/README.md
+paper_output/

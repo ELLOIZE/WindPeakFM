@@ -1,0 +1,7 @@
+{
+  "cutoff": 1.01,
+  "threshold_pa": 114.27106475830078,
+  "checkpoint": 800,
+  "calibration": "validation_sde_only",
+  "never_alarm": true
+}

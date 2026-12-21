@@ -1,7 +1,10 @@
 """Causal features, split-local transforms and the common peak objective."""
 
 from pathlib import Path
-import hashlib, json
+import hashlib
+import json
+
+from export_data import verify
 import numpy as np
 from scipy.signal import butter, sosfilt
 from scipy.fft import dct
@@ -11,11 +14,23 @@ ROOT = Path(__file__).resolve().parent
 FILTER = butter(8, 18, fs=500, output="sos")
 
 
+def experiment_hash():
+    """Bind training and control runs to the same code and input specification."""
+    digest = hashlib.sha256()
+    files = (
+        "wind.py", "learn.py", "models.py", "evaluate.py", "run.py",
+        "export_data.py", "data/manifest.json", "data/arrays.json", "data/geometry.json",
+    )
+    for name in files:
+        digest.update((ROOT / name).read_bytes().replace(b"\r\n", b"\n"))
+    return digest.hexdigest()
+
+
 def read():
     meta = json.loads((ROOT / "data/manifest.json").read_text())
     path = ROOT / "data/wind.npz"
-    if hashlib.sha256(path.read_bytes()).hexdigest() != meta["sha256"]:
-        raise ValueError("Data checksum mismatch. Extract the archive again.")
+    # Keep the local file hash for run identity after checking each array.
+    meta["sha256"] = verify(path, meta)
     ids = meta["trials"]
     assert len(set(r["id"] for r in ids)) == len(ids) == 49
     assert [

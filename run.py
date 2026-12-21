@@ -3,11 +3,11 @@
 import os
 
 os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
-import argparse, hashlib, json, platform, time
+import argparse, json, platform, time
 from types import SimpleNamespace
 import numpy as np
 import scipy, torch
-from wind import ROOT, read, Data
+from wind import experiment_hash, ROOT, read, Data
 from models import FM
 from learn import ARMS, write, load, fm_train, align, contexts, stamp
 from evaluate import evaluate, calibrate, read_table, table, decisions
@@ -70,14 +70,11 @@ def main():
             "SMOKE TEST ONLY: few updates, partial evaluation windows; no scientific conclusions."
         )
     out.mkdir(exist_ok=True, parents=True)
-    code = hashlib.sha256()
-    for name in ("wind.py", "learn.py", "models.py", "evaluate.py", "run.py", "data/manifest.json"):
-        code.update((ROOT / name).read_bytes().replace(b"\r\n", b"\n"))
     design = dict(
         config=vars(cfg),
         smoke=args.smoke,
         sha256=meta["sha256"],
-        code=code.hexdigest(),
+        code=experiment_hash(),
         hardware=hw,
         torch=str(torch.__version__),
         cuda=torch.version.cuda,

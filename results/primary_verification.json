@@ -1,0 +1,12 @@
+{
+  "test_window_rows": 20340,
+  "primary_paths": 1301760,
+  "recomputed_cases": 180,
+  "max_abs_score_error": {
+    "peak_crps": 1.3467811399436869e-06,
+    "time_crps": 1.8218206987441476e-07,
+    "wave_es": 2.211383891115304e-06
+  },
+  "alarm_decisions": 144,
+  "validation_cutoff": 1.01
+}

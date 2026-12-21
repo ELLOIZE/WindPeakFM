@@ -1,0 +1,5 @@
+Method,Magnitude CRPS (Pa),Timing CRPS (ms),Waveform ES (Pa),Brier score
+Baseline SDE,9.324,352.23,9.008,0.05751
+Adjoint matching,8.826,351.14,8.968,0.05386
+Policy gradient,9.144,351.96,8.998,0.05716
+Guidance,9.078,350.92,8.989,0.05802

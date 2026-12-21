@@ -9,8 +9,10 @@ import numpy as np
 import torch
 
 import wind
-from learn import ARMS, align, contexts, fm_train
+from ablation_eval import CONDITIONS, STRENGTHS
+from ablation_train import TimeRewardData, extra_fm
 from evaluate import evaluate
+from learn import ARMS, align, contexts, fm_train
 
 
 def main():
@@ -19,6 +21,7 @@ def main():
     cfg = SimpleNamespace(**json.loads((wind.ROOT / "config.json").read_text()))
     cfg.source_steps = cfg.target_steps = cfg.updates = 2
     cfg.samples = 8
+    cfg.validate_every = cfg.updates
     device = torch.device("cpu")
     rng = np.random.default_rng(17)
     arrays, trials = {}, []
@@ -40,19 +43,25 @@ def main():
             meta = dict(trials=trials)
             src = wind.Data(meta, "source", device)
             train = wind.Data(meta, "train", device)
+            timing = TimeRewardData(meta, "train", device)
             val = wind.Data(meta, "validation", device, train, smoke=True)
         finally:
             wind.ROOT = root
         base = fm_train(src, None, "source", 17, cfg, out)
         base = fm_train(train, base, "target", 17, cfg, out)
         ctx, vc = contexts(base, train), contexts(base, val)
-        for arm in ARMS:
-            if arm != "sde":
-                align(arm, base.head, ctx, train, cfg, 17, out)
+        for arm in ARMS[1:]:
+            align(arm, base.head, ctx, train, cfg, 17, out)
+        align("am_time", base.head, ctx, timing, cfg, 17, out)
+        extra_fm(base.head, ctx, train, cfg, 17, out)
+        for name in CONDITIONS:
+            arm = "guide" if name in STRENGTHS else name
+            cfg.strength = STRENGTHS.get(name, 1.0)
+            print(f"Evaluating {name}")
             scores = evaluate(base, vc, val, arm, cfg.updates, "validation", 17, cfg, out)
             if not all(np.isfinite(v) for v in scores.values()):
-                raise ValueError(f"Non-finite {arm} scores")
-    print("PASS: synthetic data, training, sampling and scoring for", ", ".join(ARMS))
+                raise ValueError(f"Non-finite {name} scores")
+    print("PASS: synthetic training and evaluation for", ", ".join(CONDITIONS))
 
 
 if __name__ == "__main__":
